@@ -1,0 +1,11 @@
+{
+  "forecast_metadata_sha256": "fd70b369d9b8dc89f8b874cb68b1aa09aed3c04f5184f0141fe05bd6f3b3cb51",
+  "calibration": {
+    "load_kw": 11.526206702253855,
+    "pv_kw": 9.727556642941876
+  },
+  "objective_export_weight": 1.0,
+  "network": "1-LV-rural1--0-sw",
+  "reference_native_day": 33,
+  "method": "Train-only household mean energy calibration to fixed native reference element energies. No actual-day normalization. PV clipping to fixed rating or reference peak proxy. Actual quarter-hour profiles used only for realised evaluation and hindsight comparator. Forecast hourly values held constant over four quarters. Perfect-hourly comparator uses the same temporal resolution, perfect-foresight comparator uses actual quarter-hour profiles. Nonresidential native load fixed, synthetic temperature and hypothetical devices. Perfect foresight uses same local algorithm, not global optimum. Three test dates fixed by chronological positions; no operational deployment claim."
+}

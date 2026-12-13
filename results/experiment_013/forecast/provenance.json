@@ -1,0 +1,62 @@
+{
+  "source_sha256": "81c5036e05d220609fa2df323d78ef382cdc7fee5f26bdacc34a45335d89af80",
+  "dataset": "RAPT House E, author-preprocessed",
+  "doi": "https://doi.org/10.5281/zenodo.3581895",
+  "features": [
+    "lag1_load",
+    "lag1_pv",
+    "lag7_load",
+    "lag7_pv",
+    "prev_mean_load",
+    "prev_mean_pv",
+    "sin_hour",
+    "cos_hour",
+    "sin_year",
+    "cos_year",
+    "sin_week",
+    "cos_week"
+  ],
+  "splits": {
+    "test": {
+      "min": "2019-01-21",
+      "max": "2019-07-30",
+      "nunique": 188
+    },
+    "train": {
+      "min": "2016-12-08",
+      "max": "2018-07-13",
+      "nunique": 562
+    },
+    "validation": {
+      "min": "2018-07-14",
+      "max": "2019-01-20",
+      "nunique": 188
+    }
+  },
+  "models": {
+    "load_kw": "linear",
+    "pv_kw": "persistence"
+  },
+  "ac_dates": [
+    "2019-01-21",
+    "2019-04-28",
+    "2019-07-30"
+  ],
+  "train_mean_daily_kwh": {
+    "load_kw": 11.526206702253855,
+    "pv_kw": 9.727556642941876
+  },
+  "rejected_days": [
+    "2017-03-26",
+    "2017-04-28",
+    "2017-08-16",
+    "2017-08-21",
+    "2017-10-29",
+    "2017-11-03",
+    "2018-03-25",
+    "2018-10-28",
+    "2019-03-31",
+    "2019-07-31"
+  ],
+  "method": "Day-ahead hourly forecasts at calendar midnight; lag-1 and lag-7 complete days only; no target-day observations used as predictors; validation MAE selects model independently for each target; frozen training models; prior-day observations available during test. Naive supplied calendar labels; DST transition dates excluded, no summer timezone assertion. No weather forecasts. Boosted stumps: 80 trees, learning rate .1, training quantile split candidates."
+}

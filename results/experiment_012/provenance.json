@@ -1,0 +1,111 @@
+{
+  "versions": {
+    "pandapower": "3.5.6",
+    "simbench": "1.6.3",
+    "numpy": "2.4.6",
+    "scipy": "1.18.1"
+  },
+  "mappings": {
+    "synthetic": {
+      "base_mva": 1.0,
+      "bus_mapping": {
+        "0": 0,
+        "1": 1,
+        "2": 2
+      },
+      "branch_rows": 2,
+      "reference_internal_bus": 0
+    },
+    "0": {
+      "base_mva": 1.0,
+      "bus_mapping": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13,
+        "42": 14
+      },
+      "branch_rows": 14,
+      "reference_internal_bus": 14
+    },
+    "48": {
+      "base_mva": 1.0,
+      "bus_mapping": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13,
+        "42": 14
+      },
+      "branch_rows": 14,
+      "reference_internal_bus": 14
+    },
+    "76": {
+      "base_mva": 1.0,
+      "bus_mapping": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13,
+        "42": 14
+      },
+      "branch_rows": 14,
+      "reference_internal_bus": 14
+    },
+    "92": {
+      "base_mva": 1.0,
+      "bus_mapping": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13,
+        "42": 14
+      },
+      "branch_rows": 14,
+      "reference_internal_bus": 14
+    }
+  },
+  "trials_per_snapshot": 10,
+  "noise": "Independent Gaussian synthetic V sigma .003 pu, P/Q/I sigma max(.0001 pu, .02 abs(truth)); one voltage sensor corrupted +8 sigma; residual threshold 3; removal at most one.",
+  "limitations": "Balanced positive-sequence AC model, simulated sensors, local Jacobian rank only. No load prior; no-load initialization, known reference angle. Internal PPC branch row IDs, currents per-unit. No real-world observability claim."
+}
