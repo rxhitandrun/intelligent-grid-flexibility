@@ -1,0 +1,5 @@
+,name,bus,p_mw,q_mvar,min_q_mvar,max_q_mvar,sn_mva,scaling,controllable,id_q_capability_characteristic,reactive_capability_curve,curve_style,in_service,type,current_source,phys_type,slack_weight,max_p_mw,subnet,voltLvl,min_p_mw,profile
+0,LV1.101 SGen 1,6,0.04,0.0,,,0.04,1.0,,,,,True,PV,,RES,,,LV1.101,7,,PV5
+1,LV1.101 SGen 2,10,0.078381,0.0,,,0.078381,1.0,,,,,True,PV,,RES,,,LV1.101,7,,PV8
+2,LV1.101 SGen 4,7,0.019,0.0,,,0.019,1.0,,,,,True,PV,,RES,,,LV1.101,7,,PV6
+3,LV1.101 SGen 3,12,0.023,0.0,,,0.023,1.0,,,,,True,PV,,RES,,,LV1.101,7,,PV5

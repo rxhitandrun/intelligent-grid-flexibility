@@ -1,0 +1,7 @@
+scenario,iteration,lp_slack_pct_points,quarter_violations,score,selected
+Joint without network limits,1,0.0,0,665.917809844377,False
+Joint without network limits,2,0.0,0,665.4777419211395,False
+Joint without network limits,3,0.0,0,665.1912576751981,True
+Network-aware coordinated,1,0.0,0,665.917809844377,False
+Network-aware coordinated,2,0.0,0,665.4777419211395,False
+Network-aware coordinated,3,0.0,0,665.1912576751715,True

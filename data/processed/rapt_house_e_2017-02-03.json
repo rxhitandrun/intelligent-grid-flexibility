@@ -1,0 +1,38 @@
+{
+  "dataset": "iHomeLab RAPT House E, author-preprocessed data",
+  "doi": "https://doi.org/10.5281/zenodo.3581895",
+  "paper": "https://doi.org/10.3390/data5010017",
+  "license": "CC-BY (paper)",
+  "source_files": {
+    "dfE_300s.hdf": "81c5036e05d220609fa2df323d78ef382cdc7fee5f26bdacc34a45335d89af80",
+    "dfE_3600s.hdf": "300aa93e941f743bd133579849d58f3ca98cf4c9ae7ab2029eaff3111e7d51dc"
+  },
+  "source_columns": [
+    "E_total_cons_power",
+    "E_prod_power",
+    "E_weather_temperature_out"
+  ],
+  "source_time_zone": "Europe/Zurich",
+  "timestamp_assumption": "Published winter UTC+1 convention; summer/DST not assessed",
+  "day": "2017-02-03",
+  "selection_rule": "Minimum hourly temperature RMSE among complete positive-PV February days; selected before optimisation",
+  "source_resolution_minutes": {
+    "power": 5,
+    "temperature": 60
+  },
+  "source_power_units": "W (mean)",
+  "output_resolution_minutes": 15,
+  "output_power_units": "kW (mean)",
+  "output_sha256": "e4b5051ec6de79e93c2766ff3e611616e35832de816c1131484e7e3aa2476134",
+  "load_kwh": 18.071333333333335,
+  "pv_kwh": 7.021833333333333,
+  "weather_source": "RAPT House E local weather station",
+  "weather_temperature_units": "C",
+  "weather_mapping": "Hourly value held over four quarters",
+  "temperature_mean_c": 6.375,
+  "temperature_min_c": 3.9,
+  "temperature_max_c": 10.5,
+  "temperature_rmse_vs_reference_c": 1.02469507659596,
+  "caveats": "Original publication may interpolate short gaps. No additional gap filling. Measured shapes are transferred to a different benchmark feeder; no site validation. Added EV/HP demand is hypothetical.",
+  "created_utc": "2026-12-13T15:38:43.472456+00:00"
+}
