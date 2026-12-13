@@ -1,0 +1,169 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,tabularx,array,xcolor,graphicx,hyperref,fancyhdr}
+\definecolor{navy}{HTML}{173C56}
+\definecolor{teal}{HTML}{146B70}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=teal,citecolor=teal,pdftitle={Intelligent Grid Flexibility},pdfauthor={Rohith Menon}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\renewcommand{\arraystretch}{1.16}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\textcolor{navy}{INTELLIGENT GRID FLEXIBILITY}}\rhead{\small Independent research report}\cfoot{\small\thepage}
+\setlength{\headheight}{14pt}
+\newcommand{\kw}{\,\mathrm{kW}}
+\newcommand{\kwh}{\,\mathrm{kWh}}
+\newcommand{\sect}[1]{\section*{\textcolor{navy}{#1}}}
+\begin{document}
+\thispagestyle{plain}
+{\small\textcolor{teal}{INDEPENDENT COMPUTATIONAL RESEARCH \enspace | \enspace DECEMBER 2026}}\par\vspace{5mm}
+{\LARGE\bfseries\textcolor{navy}{Network-Aware Coordination of\\ Distributed Energy Resources}}\par\vspace{2mm}
+{\large AC-validated flexibility optimisation, state estimation and forecast-driven scheduling}\par\vspace{5mm}
+{\large Rohith Menon}\par
+\smallskip
+\href{https://github.com/rxhitandrun/intelligent-grid-flexibility}{github.com/rxhitandrun/intelligent-grid-flexibility}\par
+\small Results checkpoint: \href{https://github.com/rxhitandrun/intelligent-grid-flexibility/commit/5e6e6b0}{\texttt{5e6e6b0}} \quad | \quad Experiments 001--013\normalsize
+\sect{Abstract}
+Distributed energy resources (DERs) may help relieve congestion in active distribution networks, but their flexibility is constrained by customer requirements, electrical limits and uncertainty. This independent simulation study develops a progression from synthetic AC networks to a SimBench low-voltage feeder, incorporates measurement-derived household profiles, and compares coordinated EV, battery and heat-pump scheduling. Across seven purposively selected benchmark days, coordination reduces peak import by a mean of 27.34\% relative to uncontrolled devices. At 2.3 times native PV capacity, flexible scheduling restores sampled electrical feasibility; at three times capacity, explicit network constraints reduce maximum transformer loading from 131.81\% to 122.34\% relative to unconstrained joint scheduling, without eliminating overload. A peak-export penalty reduces peak export by 30.60\% and 28.94\% on two profiles. Supplementary state estimation and historical forecasting studies show the effects of missing measurements and the limited operational value of modest point-forecast improvements. Results motivate a proposed extension to time-bound flexibility deliverability and reliability-aware bidding, not a claim that such bidding has been implemented.
+
+\textbf{Keywords:} distribution networks; DER aggregation; flexibility; sequential linear programming; AC power flow; uncertainty; aggregator bidding.
+\sect{1. Research motivation and scope}
+Network-aware aggregation must account for both the physical limits of the feeder and the intertemporal needs of consumers. Existing research already treats network-secure bidding under uncertainty \cite{iria}, flexibility procurement \cite{hashmi} and DER flexibility valuation \cite{churkin}. The contribution of this portfolio is an auditable computational preparation study, not a new market mechanism. The completed experiments examine how device scheduling changes feeder peaks and sampled feasibility, how results change under electrical stress, and how imperfect monitoring and forecasting affect supporting methods. The proposed doctoral direction is to connect this foundation to reliable delivery commitments. No university affiliation, field deployment or global optimality is claimed.
+\newpage
+\sect{2. Models and experimental design}
+Experiments 001--008 progress through synthetic AC power flow, PV placement, daily simulation, individual battery/EV/heat-pump models and joint scheduling. Experiment 009 transfers the approach to SimBench \cite{simbench}; Experiments 010--013 extend it through empirical shapes, sensitivity, estimation and forecasts. The benchmark \texttt{1-LV-rural1--0-sw} has 15 buses, 13 lines, one transformer, 13 native loads and four PV generators. The reference day is 3 February 2016, selected from regular positive-PV blocks by proximity to median PV energy, not as a statistically representative day.
+
+\textbf{Electrical model.} Balanced AC nodal injections satisfy, for bus $i$,
+\begin{align*}
+ P_i &= V_i\sum_j V_j(G_{ij}\cos\theta_{ij}+B_{ij}\sin\theta_{ij}),\\
+ Q_i &= V_i\sum_j V_j(G_{ij}\sin\theta_{ij}-B_{ij}\cos\theta_{ij}).
+\end{align*}
+Newton--Raphson uses DC initialisation and voltage angles, with 30 iterations permitted. The adopted research limits are $0.95\le V_i\le1.05$ pu and line/transformer loading at most 100\%. Convergence does not imply limit compliance.
+
+\textbf{Device models.} For hourly decisions ($\Delta t=1$ h), battery energy follows $e_{t+1}=e_t+\Delta t(\eta_c c_t-d_t/\eta_d)$, with bounded power, SOC and cyclic terminal state. EVs charge only during prescribed availability windows and satisfy required departure energy, $\sum_t\eta_{EV}p_{EV,t}\Delta t=12\kwh$ per vehicle. Heat pumps use a first-order RC model,
+\[T_{t+1}=aT_t+(1-a)\left(T^{out}_t+\frac{\mathrm{COP}_t p_{HP,t}}{UA}\right),\quad a=e^{-UA\Delta t/C}.\]
+The benchmark pilot contains six EVs (72 kWh total required battery gain), three equivalent heat-pump groups (9 kW total), and a 15 kW/75 kWh battery. Battery efficiency is 0.95 in each direction, SOC 20--90\%, initial/final 20\%; indoor comfort is 20--22$^\circ$C, with initial/final 21$^\circ$C. Device placement and thermal parameters are illustrative.
+
+\textbf{Scheduling.} Compare native, uncontrolled, independent, joint without network limits, and network-aware schedules. Local AC sensitivities approximate network responses as $y\approx y^0+H\Delta p$. Sequential LP iterations use trust regions in the later formulation, and selected candidates undergo nonlinear AC checks at 96 quarter-hour samples. The network-aware LP first minimises maximum constraint slack, then the weighted objective
+\[J_\lambda=E_{imp}+0.25E_{exp}+3P_{imp}^{max}+\lambda P_{exp}^{max}+0.02E_{throughput}.\]
+Coefficients are illustrative weights, not tariffs. The original objective has $\lambda=0$; Experiment 011D varies it. Device scheduling remains hourly. From combined 011B--D, joint sensitivity/peak constraints use quarter-hour resolution, while independent scheduling retains hourly approximations. Joint versus independent improvements therefore do not isolate coordination alone.
+\newpage
+\sect{3. Benchmark and measurement-derived profiles}
+\textbf{Experiment 009.} On the native reference day, the network has 483.19 kWh native demand and 255.31 kWh PV generation. Five scenarios yield 480 final AC records; all satisfy sampled network limits. The native baseline has no incremental DER service obligation and is contextual rather than an equal-service comparator.
+
+\begin{center}\small
+\begin{tabular}{lrrrrr}\toprule
+Metric & Native & Uncontrolled & Independent & Joint & Network-aware\\\midrule
+Peak import (kW)&40.22&66.92&46.23&41.43&41.43\\
+Peak export (kW)&28.57&24.65&17.55&11.29&11.29\\
+Import (kWh)&342.74&524.09&474.12&461.89&461.89\\
+Export (kWh)&101.71&65.35&14.21&7.24&7.24\\
+Max transformer (\%)&25.70&41.59&29.23&26.41&26.41\\\bottomrule
+\end{tabular}\par\smallskip
+\textit{Table 1. Native reference day; values rounded from Experiment 009.}
+\end{center}
+Network-aware peak import is 38.08\% below uncontrolled and 10.38\% below independent operation. Both joint methods return the same results; explicit network constraints yield no incremental feasibility benefit on this lightly loaded day. Device energy and thermal constraints pass the final audit.
+
+\textbf{Experiment 010.} House E from the iHomeLab RAPT dataset \cite{rapt,raptdata} provides author-preprocessed five-minute demand/PV and hourly outdoor temperature. The selected 3 February 2017 day is a close February temperature match to the illustrative reference, not a representative household day. Five-minute power is aggregated to quarter hours, and shared normalised shapes replace the three H0 demand and four PV shapes while preserving each element's native daily energy. Other loads retain benchmark profiles. Case A uses illustrative weather; Case B uses measured outdoor temperature. The shape transfer imposes synchronisation and is not validation of a monitored feeder.
+
+\begin{center}\small
+\begin{tabular}{lrrrr}\toprule
+Case B metric & Empirical baseline & Uncontrolled & Independent & Joint/network\\\midrule
+Peak import (kW)&39.15&65.95&48.55&41.98\\
+Peak export (kW)&49.17&45.49&28.37&44.35\\
+Export energy (kWh)&141.56&126.29&65.23&62.97\\\bottomrule
+\end{tabular}\par\smallskip
+\textit{Table 2. Empirical-shape Case B. The first column is the empirical baseline.}
+\end{center}
+Although daily native energy is unchanged, baseline export increases from 101.71 to 141.56 kWh. Coordination lowers Case B peak import by 36.34\% versus uncontrolled, but increases peak export by 56.32\% versus independent scheduling. This exposes an objective trade-off, rather than proving that coordination is uniformly superior. All 960 final AC records across cases A/B converge without sampled violations. The modest temperature effect is conditional on the selected close-match day.
+\newpage
+\sect{4. Robustness, stress and scalability}
+Seven days were preselected from 364 regular calendar days in the 2016 profiles: the reference, four seasonal median net-energy days and two annual extreme loss-free import/export proxy days. Initial device states and illustrative winter weather are reset each day. Peak reductions versus uncontrolled range from 5.02 to 38.08\% (mean 27.34\%, median 29.88\%). All 35 scenario-days satisfy the sampled limits. These are descriptive results, not annual reliability estimates.
+
+Demand growth on 1 January and PV growth on 27 July are tested separately with unchanged network ratings. All 1,920 screen records converge; demand and PV stress first violate limits at 3 times growth in the coarse screen. Finer sampling gives the following transformer results.
+\begin{center}\small
+\begin{tabular}{rrrrrr}\toprule
+&\multicolumn{2}{c}{Demand growth}&\multicolumn{3}{c}{PV growth}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}
+Factor & Uncontrolled & Network-aware & Uncontrolled & Joint & Network-aware\\\midrule
+2.0 &98.05&95.61&90.61&84.21&84.21\\
+2.1 &102.98&100.53&95.66&88.93&88.93\\
+2.2 &107.91&105.46&100.70&93.65&93.65\\
+2.3 &112.87&110.40&105.74&98.37&98.37\\
+3.0 &148.00&145.50&140.82&131.81&122.34\\\bottomrule
+\end{tabular}\par\smallskip
+\textit{Table 3. Maximum transformer loading (\%); rated limit 100\%.}
+\end{center}
+The demand feasibility boundary is bracketed by 2.0 and 2.1 for the tested methods. At 2.2 and 2.3 PV growth all three flexible methods restore feasibility. At 3.0 PV growth, explicit network limits reduce peak export from 214.74 to 199.35 kW and maximum transformer loading by 9.47 percentage points versus joint scheduling, but violation intervals rise from 18 to 19 (4.50 to 4.75 hours). The objective prioritises maximum severity rather than count; positive slack is not a global infeasibility certificate.
+
+\textbf{Device scaling.} For 1, 2 and 4 times identical parallel devices, reference-day coordinated peaks are 40.24, 40.67 and 54.68 kW; relative reductions versus corresponding uncontrolled cases are 39.87\%, 56.63\% and 63.04\%. Higher device penetration increases both flexibility and load. On the 2.2 times PV stress day the coordinated maximum transformer loading falls from 93.65 to 86.00\% across this scaling range.
+
+\textbf{Objective redesign.} In the quarter-hour formulation, adding $\lambda=1$ reduces native July peak export from 58.95 to 40.91 kW (30.60\%) and empirical peak export from 34.87 to 24.78 kW (28.94\%). Peak import changes by less than 0.004 kW in both cases. The reported peaks plateau at $\lambda=3,6$; this is not proof of identical schedules or universal optimal weights. Scores with different objective weights are not directly comparable.
+\newpage
+\sect{5. Supplementary monitoring and forecasting}
+\textbf{State estimation (012).} The nonlinear weighted least-squares estimator minimises the weighted squared measurement residual for voltage magnitudes and non-reference angles,\[ (z-h(x))^TR^{-1}(z-h(x)). \] Simulated voltage, power-injection and branch-current measurements use independent Gaussian noise (voltage standard deviation 0.003 pu; other standard deviations scaled to clean values). Numerical Jacobian rank checks diagnose local identifiability. A single voltage measurement is corrupted by $+8\sigma$; screening uses normalised residuals and removes at most one sensor.
+\begin{center}\small
+\begin{tabular}{lrrr}\toprule
+Benchmark case & Estimates/attempts & V RMSE (pu) & Angle RMSE (deg)\\\midrule
+Full noisy &40/40&0.000605&0.002140\\
+No current &40/40&0.000605&0.002554\\
+Random missing (35\% probability)&8/40&0.000798&0.129299\\
+Voltage only&0/40&--&--\\
+Bad data raw&40/40&0.001690&0.002188\\
+Bad data screened&40/40&0.000615&0.002142\\\bottomrule
+\end{tabular}\par\smallskip\textit{Table 4. Mean errors conditional on successful estimation.}
+\end{center}
+Five noiseless recoveries pass; 222 of 305 total trial records yield estimates. Of the 32 unsuccessful benchmark missing-data cases, 31 are estimation failures and one is initially rank deficient. Corrupted-sensor identification succeeds in 50/50 designed trials across synthetic and benchmark networks. No real-world reliability or false-positive rate is established.
+
+\textbf{Forecasting (013).} Complete historical days and lagged features are split chronologically: 562 training, 188 validation, 188 test days (22,512 hourly samples). Persistence, linear regression and 80 boosted regression stumps use historical power and calendar features, without target-day observations. Validation MAE selects linear demand and persistent PV models; no test-based reselection occurs.
+\begin{center}\small
+\begin{tabular}{lrrrr}\toprule
+&\multicolumn{2}{c}{Demand (kW)}&\multicolumn{2}{c}{PV (kW)}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Test model & MAE & RMSE & MAE & RMSE\\\midrule
+Persistence&0.247847&0.426662&0.215531&0.477866\\
+Linear&0.229417&0.321765&0.234675&0.412618\\
+Boosted stumps&0.225942&0.314945&0.233083&0.409139\\\bottomrule
+\end{tabular}\par\smallskip\textit{Table 5. Held-out forecast accuracy; 4,512 hourly samples per target.}
+\end{center}
+Linear demand RMSE improves 24.59\% versus persistence, but signed test energy bias rises to +199.38 kWh. PV persistence wins MAE, not RMSE. Forecast accuracy alone does not establish operational value.
+\newpage
+\sect{6. Realised scheduling and numerical validation}
+Three chronological test positions (first, middle and last) were fixed before the AC comparison: 21 January, 28 April and 30 July 2019. Household profiles are mapped onto the benchmark using training-period calibration, with fixed native reference energy scales rather than target-day energy normalisation. Hourly forecasts drive scheduling with $\lambda=1$; the unchanged schedules are applied to realised quarter-hour profiles. Hindsight comparators use actual hourly or quarter-hour profiles and are not guaranteed global bounds.
+\begin{center}\small
+\begin{tabular}{lrrrr}\toprule
+Method & Jan & Apr & Jul & Mean\\\midrule
+Quarter-hour hindsight&737.63&598.39&505.83&613.95\\
+Hourly hindsight&738.83&629.70&551.11&639.88\\
+Persistence&739.79&650.75&528.73&639.76\\
+Validation selected&740.79&649.64&528.33&639.58\\\bottomrule
+\end{tabular}\par\smallskip\textit{Table 6. Realised weighted objective; lower is preferable, not currency.}
+\end{center}
+The selected models improve the mean realised score by only 0.0271\% versus persistence, with one worse and two better outcomes. On July 30, forecast-driven schedules outperform hourly hindsight, which can occur because aggregation and local optimisation do not guarantee a global bound. No uncontrolled comparator is included. All 12 planning and realised scenario-days satisfy sampled electrical limits, but the sample is too small to infer reliability.
+
+\textbf{Saved-file audits.} Experiment 011 produced 17,184 converged final AC records, including 384 reference checks, 1,920 stress-screen records and 14,880 optimisation records. Of 155 optimisation scenario-days, 122 are feasible and 33 contain limit violations; 190 violating records are retained. The counts include repeated cases. Experiment 013 has 1,152 planning and 1,152 realised records, 54,144 prediction rows and 12 audited forecast metric combinations. Audits check energy conservation, device states and record completeness.
+\begin{center}\small
+\begin{tabular}{lrrr}\toprule
+Study & Max P residual (kW)&Max Q residual (kvar)&Max energy residual (kWh)\\\midrule
+011 optimisation&$2.39\times10^{-8}$&$5.72\times10^{-8}$&$9.42\times10^{-8}$\\
+013 planning&$3.78\times10^{-10}$&$7.40\times10^{-10}$&$3.03\times10^{-9}$\\
+013 realised&$4.83\times10^{-10}$&$1.04\times10^{-9}$&$3.29\times10^{-9}$\\\bottomrule
+\end{tabular}\par\smallskip\textit{Table 7. Maximum absolute residuals from the author's local final audits.}
+\end{center}
+Reproduction uses Python 3.14.7, pandapower 3.5.6, SimBench 1.6.3 and the pinned dependency file\newline \texttt{requirements\_empirical.txt}. Source scripts, selected results and provenance are published at the stated checkpoint. Full RAPT histories and detailed 013 time series remain local and must be regenerated for a fresh-clone audit. Numerical validation is not validation against real grid measurements. Detailed methods and source tables are in the repository documentation for Experiments 009--013; final audit counts are from the local execution transcripts.
+\newpage
+\sect{7. Proposed extension: reliable flexibility commitments}
+The results motivate a research direction relevant to aggregator bidding, but the existing literature already models network-constrained bids under uncertainty \cite{iria,hashmi}. A defensible next question is how modelled delivery probabilities calibrate against out-of-sample nonlinear AC outcomes for heterogeneous DERs with intertemporal constraints. A specific novel contribution would require a fuller literature review.
+
+Define a counterfactual baseline import $P_t^0$, service interval set $\mathcal T$, and activated import $P_t^a$. For an import-reduction product, define $F_t=P_t^0-P_t^a$. A proposed commitment $b\ge0$ would require
+\[\Pr\{F_t\ge b\ \forall t\in\mathcal T,\ \text{network and device limits satisfied}\}\ge1-\epsilon.\]
+This joint event is stricter than separate per-interval probabilities. The baseline, activation duration, recovery obligation and allowable recourse must be specified before estimating delivery. A prospective study would compare deterministic and risk-constrained bids under correlated demand/PV errors, EV availability, SOC and thermal uncertainty, with separate scenario calibration and held-out testing. Economic evaluation would consider illustrative availability/utilisation income, activation/recovery costs and under-delivery penalties before adopting verified market-product rules. No such commitments, probability calibration or bidding results are reported here.
+
+\textbf{Limitations and conclusion.} The work is balanced steady-state simulation on one benchmark, with hypothetical device ratings and placements, one transferred household history, selected days and fixed thermal assumptions in most stress studies. Local linearisation and sampled AC checks do not prove global or continuous-time feasibility. State estimation uses synthetic sensors and is not linked to control; forecasting is open-loop and tested on three realised days. No annual hosting-capacity, financial-return or field-performance claim is warranted. Nevertheless, the documented results distinguish peak shaving, electrical feasibility and overload severity, providing a reproducible foundation for doctoral research into deliverability and bidding.\par
+\begin{thebibliography}{9}\small\setlength{\itemsep}{0pt}
+\bibitem{simbench} S. Meinecke et al., ``SimBench---A Benchmark Dataset of Electric Power Systems to Compare Innovative Solutions Based on Power Flow Analysis,'' \emph{Energies}, 13(12), 3290, 2020. \href{https://doi.org/10.3390/en13123290}{doi:10.3390/en13123290}.
+\bibitem{rapt} P. Huber et al., ``Residential Power Traces for Five Houses: The iHomeLab RAPT Dataset,'' \emph{Data}, 5(1), 17, 2020. \href{https://doi.org/10.3390/data5010017}{doi:10.3390/data5010017}.
+\bibitem{raptdata} iHomeLab RAPT Dataset, Zenodo. \href{https://doi.org/10.5281/zenodo.3581895}{doi:10.5281/zenodo.3581895}.
+\bibitem{iria} J. Iria, A. Coelho and F. Soares, ``Network-secure bidding strategy for aggregators under uncertainty,'' \emph{Sustainable Energy, Grids and Networks}, 30, 100666, 2022. \href{https://doi.org/10.1016/j.segan.2022.100666}{doi:10.1016/j.segan.2022.100666}.
+\bibitem{hashmi} M. U. Hashmi et al., ``Robust flexibility needs assessment with bid matching framework for distribution network operators,'' \emph{Sustainable Energy, Grids and Networks}, 101069, 2023. \href{https://doi.org/10.1016/j.segan.2023.101069}{doi:10.1016/j.segan.2023.101069}.
+\bibitem{churkin} A. Churkin et al., ``Tracing, Ranking and Valuation of Aggregated DER Flexibility in Active Distribution Networks,'' \emph{IEEE Transactions on Smart Grid}, 2024 (early access 2023). \href{https://doi.org/10.1109/TSG.2023.3296981}{doi:10.1109/TSG.2023.3296981}.
+\end{thebibliography}
+\end{document}
