@@ -1,0 +1,169 @@
+scenario,bus,cohort,mode,vehicles,arrival,departure,hour,charge_kw,energy_start_kwh,energy_end_kwh,soc_start_pct,soc_end_pct
+Immediate EV,A,day,Immediate,4,9,16,9,28.0,120.0,146.6,50.0,61.083333333333336
+Immediate EV,B,day,Immediate,4,9,16,9,28.0,120.0,146.6,50.0,61.083333333333336
+Immediate EV,C,day,Immediate,4,9,16,9,28.0,120.0,146.6,50.0,61.083333333333336
+Immediate EV,A,day,Immediate,4,9,16,10,22.526315789473685,146.6,168.0,61.083333333333336,70.0
+Immediate EV,B,day,Immediate,4,9,16,10,22.526315789473685,146.6,168.0,61.083333333333336,70.0
+Immediate EV,C,day,Immediate,4,9,16,10,22.526315789473685,146.6,168.0,61.083333333333336,70.0
+Immediate EV,A,day,Immediate,4,9,16,11,0.0,168.0,168.0,70.0,70.0
+Immediate EV,B,day,Immediate,4,9,16,11,0.0,168.0,168.0,70.0,70.0
+Immediate EV,C,day,Immediate,4,9,16,11,0.0,168.0,168.0,70.0,70.0
+Immediate EV,A,day,Immediate,4,9,16,12,0.0,168.0,168.0,70.0,70.0
+Immediate EV,B,day,Immediate,4,9,16,12,0.0,168.0,168.0,70.0,70.0
+Immediate EV,C,day,Immediate,4,9,16,12,0.0,168.0,168.0,70.0,70.0
+Immediate EV,A,day,Immediate,4,9,16,13,0.0,168.0,168.0,70.0,70.0
+Immediate EV,B,day,Immediate,4,9,16,13,0.0,168.0,168.0,70.0,70.0
+Immediate EV,C,day,Immediate,4,9,16,13,0.0,168.0,168.0,70.0,70.0
+Immediate EV,A,day,Immediate,4,9,16,14,0.0,168.0,168.0,70.0,70.0
+Immediate EV,B,day,Immediate,4,9,16,14,0.0,168.0,168.0,70.0,70.0
+Immediate EV,C,day,Immediate,4,9,16,14,0.0,168.0,168.0,70.0,70.0
+Immediate EV,A,day,Immediate,4,9,16,15,0.0,168.0,168.0,70.0,70.0
+Immediate EV,B,day,Immediate,4,9,16,15,0.0,168.0,168.0,70.0,70.0
+Immediate EV,C,day,Immediate,4,9,16,15,0.0,168.0,168.0,70.0,70.0
+Immediate EV,A,evening,Immediate,4,17,24,17,28.0,120.0,146.6,50.0,61.083333333333336
+Immediate EV,B,evening,Immediate,4,17,24,17,28.0,120.0,146.6,50.0,61.083333333333336
+Immediate EV,C,evening,Immediate,4,17,24,17,28.0,120.0,146.6,50.0,61.083333333333336
+Immediate EV,A,evening,Immediate,4,17,24,18,22.526315789473685,146.6,168.0,61.083333333333336,70.0
+Immediate EV,B,evening,Immediate,4,17,24,18,22.526315789473685,146.6,168.0,61.083333333333336,70.0
+Immediate EV,C,evening,Immediate,4,17,24,18,22.526315789473685,146.6,168.0,61.083333333333336,70.0
+Immediate EV,A,evening,Immediate,4,17,24,19,0.0,168.0,168.0,70.0,70.0
+Immediate EV,B,evening,Immediate,4,17,24,19,0.0,168.0,168.0,70.0,70.0
+Immediate EV,C,evening,Immediate,4,17,24,19,0.0,168.0,168.0,70.0,70.0
+Immediate EV,A,evening,Immediate,4,17,24,20,0.0,168.0,168.0,70.0,70.0
+Immediate EV,B,evening,Immediate,4,17,24,20,0.0,168.0,168.0,70.0,70.0
+Immediate EV,C,evening,Immediate,4,17,24,20,0.0,168.0,168.0,70.0,70.0
+Immediate EV,A,evening,Immediate,4,17,24,21,0.0,168.0,168.0,70.0,70.0
+Immediate EV,B,evening,Immediate,4,17,24,21,0.0,168.0,168.0,70.0,70.0
+Immediate EV,C,evening,Immediate,4,17,24,21,0.0,168.0,168.0,70.0,70.0
+Immediate EV,A,evening,Immediate,4,17,24,22,0.0,168.0,168.0,70.0,70.0
+Immediate EV,B,evening,Immediate,4,17,24,22,0.0,168.0,168.0,70.0,70.0
+Immediate EV,C,evening,Immediate,4,17,24,22,0.0,168.0,168.0,70.0,70.0
+Immediate EV,A,evening,Immediate,4,17,24,23,0.0,168.0,168.0,70.0,70.0
+Immediate EV,B,evening,Immediate,4,17,24,23,0.0,168.0,168.0,70.0,70.0
+Immediate EV,C,evening,Immediate,4,17,24,23,0.0,168.0,168.0,70.0,70.0
+50% flexible EV,A,day,Immediate,2,9,16,9,14.0,60.0,73.3,50.0,61.083333333333336
+50% flexible EV,B,day,Immediate,2,9,16,9,14.0,60.0,73.3,50.0,61.083333333333336
+50% flexible EV,C,day,Immediate,2,9,16,9,14.0,60.0,73.3,50.0,61.083333333333336
+50% flexible EV,A,day,Immediate,2,9,16,10,11.263157894736842,73.3,84.0,61.083333333333336,70.0
+50% flexible EV,B,day,Immediate,2,9,16,10,11.263157894736842,73.3,84.0,61.083333333333336,70.0
+50% flexible EV,C,day,Immediate,2,9,16,10,11.263157894736842,73.3,84.0,61.083333333333336,70.0
+50% flexible EV,A,day,Immediate,2,9,16,11,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,B,day,Immediate,2,9,16,11,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,C,day,Immediate,2,9,16,11,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,A,day,Immediate,2,9,16,12,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,B,day,Immediate,2,9,16,12,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,C,day,Immediate,2,9,16,12,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,A,day,Immediate,2,9,16,13,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,B,day,Immediate,2,9,16,13,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,C,day,Immediate,2,9,16,13,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,A,day,Immediate,2,9,16,14,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,B,day,Immediate,2,9,16,14,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,C,day,Immediate,2,9,16,14,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,A,day,Immediate,2,9,16,15,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,B,day,Immediate,2,9,16,15,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,C,day,Immediate,2,9,16,15,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,A,day,Flexible,2,9,16,9,0.0,60.0,60.0,50.0,50.0
+50% flexible EV,B,day,Flexible,2,9,16,9,0.0,60.0,60.0,50.0,50.0
+50% flexible EV,C,day,Flexible,2,9,16,9,0.0,60.0,60.0,50.0,50.0
+50% flexible EV,A,day,Flexible,2,9,16,10,0.0,60.0,60.0,50.0,50.0
+50% flexible EV,B,day,Flexible,2,9,16,10,0.0,60.0,60.0,50.0,50.0
+50% flexible EV,C,day,Flexible,2,9,16,10,0.0,60.0,60.0,50.0,50.0
+50% flexible EV,A,day,Flexible,2,9,16,11,1.1315789473684248,60.0,61.075,50.0,50.895833333333336
+50% flexible EV,B,day,Flexible,2,9,16,11,1.1315789473684248,60.0,61.075,50.0,50.895833333333336
+50% flexible EV,C,day,Flexible,2,9,16,11,1.1315789473684248,60.0,61.075,50.0,50.895833333333336
+50% flexible EV,A,day,Flexible,2,9,16,12,14.0,61.075,74.375,50.895833333333336,61.979166666666664
+50% flexible EV,B,day,Flexible,2,9,16,12,14.0,61.075,74.375,50.895833333333336,61.979166666666664
+50% flexible EV,C,day,Flexible,2,9,16,12,14.0,61.075,74.375,50.895833333333336,61.979166666666664
+50% flexible EV,A,day,Flexible,2,9,16,13,10.131578947368425,74.375,84.0,61.979166666666664,70.0
+50% flexible EV,B,day,Flexible,2,9,16,13,10.131578947368425,74.375,84.0,61.979166666666664,70.0
+50% flexible EV,C,day,Flexible,2,9,16,13,10.131578947368425,74.375,84.0,61.979166666666664,70.0
+50% flexible EV,A,day,Flexible,2,9,16,14,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,B,day,Flexible,2,9,16,14,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,C,day,Flexible,2,9,16,14,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,A,day,Flexible,2,9,16,15,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,B,day,Flexible,2,9,16,15,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,C,day,Flexible,2,9,16,15,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,A,evening,Immediate,2,17,24,17,14.0,60.0,73.3,50.0,61.083333333333336
+50% flexible EV,B,evening,Immediate,2,17,24,17,14.0,60.0,73.3,50.0,61.083333333333336
+50% flexible EV,C,evening,Immediate,2,17,24,17,14.0,60.0,73.3,50.0,61.083333333333336
+50% flexible EV,A,evening,Immediate,2,17,24,18,11.263157894736842,73.3,84.0,61.083333333333336,70.0
+50% flexible EV,B,evening,Immediate,2,17,24,18,11.263157894736842,73.3,84.0,61.083333333333336,70.0
+50% flexible EV,C,evening,Immediate,2,17,24,18,11.263157894736842,73.3,84.0,61.083333333333336,70.0
+50% flexible EV,A,evening,Immediate,2,17,24,19,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,B,evening,Immediate,2,17,24,19,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,C,evening,Immediate,2,17,24,19,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,A,evening,Immediate,2,17,24,20,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,B,evening,Immediate,2,17,24,20,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,C,evening,Immediate,2,17,24,20,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,A,evening,Immediate,2,17,24,21,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,B,evening,Immediate,2,17,24,21,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,C,evening,Immediate,2,17,24,21,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,A,evening,Immediate,2,17,24,22,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,B,evening,Immediate,2,17,24,22,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,C,evening,Immediate,2,17,24,22,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,A,evening,Immediate,2,17,24,23,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,B,evening,Immediate,2,17,24,23,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,C,evening,Immediate,2,17,24,23,0.0,84.0,84.0,70.0,70.0
+50% flexible EV,A,evening,Flexible,2,17,24,17,0.0,60.0,60.0,50.0,50.0
+50% flexible EV,B,evening,Flexible,2,17,24,17,0.0,60.0,60.0,50.0,50.0
+50% flexible EV,C,evening,Flexible,2,17,24,17,0.0,60.0,60.0,50.0,50.0
+50% flexible EV,A,evening,Flexible,2,17,24,18,0.0,60.0,60.0,50.0,50.0
+50% flexible EV,B,evening,Flexible,2,17,24,18,0.0,60.0,60.0,50.0,50.0
+50% flexible EV,C,evening,Flexible,2,17,24,18,0.0,60.0,60.0,50.0,50.0
+50% flexible EV,A,evening,Flexible,2,17,24,19,0.0,60.0,60.0,50.0,50.0
+50% flexible EV,B,evening,Flexible,2,17,24,19,0.0,60.0,60.0,50.0,50.0
+50% flexible EV,C,evening,Flexible,2,17,24,19,0.0,60.0,60.0,50.0,50.0
+50% flexible EV,A,evening,Flexible,2,17,24,20,0.0,60.0,60.0,50.0,50.0
+50% flexible EV,B,evening,Flexible,2,17,24,20,0.0,60.0,60.0,50.0,50.0
+50% flexible EV,C,evening,Flexible,2,17,24,20,0.0,60.0,60.0,50.0,50.0
+50% flexible EV,A,evening,Flexible,2,17,24,21,1.1315789473684248,60.0,61.075,50.0,50.895833333333336
+50% flexible EV,B,evening,Flexible,2,17,24,21,1.1315789473684248,60.0,61.075,50.0,50.895833333333336
+50% flexible EV,C,evening,Flexible,2,17,24,21,1.1315789473684248,60.0,61.075,50.0,50.895833333333336
+50% flexible EV,A,evening,Flexible,2,17,24,22,10.131578947368425,61.075,70.7,50.895833333333336,58.916666666666664
+50% flexible EV,B,evening,Flexible,2,17,24,22,10.131578947368425,61.075,70.7,50.895833333333336,58.916666666666664
+50% flexible EV,C,evening,Flexible,2,17,24,22,10.131578947368425,61.075,70.7,50.895833333333336,58.916666666666664
+50% flexible EV,A,evening,Flexible,2,17,24,23,14.0,70.7,84.0,58.916666666666664,70.0
+50% flexible EV,B,evening,Flexible,2,17,24,23,14.0,70.7,84.0,58.916666666666664,70.0
+50% flexible EV,C,evening,Flexible,2,17,24,23,14.0,70.7,84.0,58.916666666666664,70.0
+100% flexible EV,A,day,Flexible,4,9,16,9,0.0,120.0,120.0,50.0,50.0
+100% flexible EV,B,day,Flexible,4,9,16,9,0.0,120.0,120.0,50.0,50.0
+100% flexible EV,C,day,Flexible,4,9,16,9,0.0,120.0,120.0,50.0,50.0
+100% flexible EV,A,day,Flexible,4,9,16,10,0.0,120.0,120.0,50.0,50.0
+100% flexible EV,B,day,Flexible,4,9,16,10,0.0,120.0,120.0,50.0,50.0
+100% flexible EV,C,day,Flexible,4,9,16,10,0.0,120.0,120.0,50.0,50.0
+100% flexible EV,A,day,Flexible,4,9,16,11,8.131578947368425,120.0,127.72500000000001,50.0,53.21875
+100% flexible EV,B,day,Flexible,4,9,16,11,8.131578947368425,120.0,127.72500000000001,50.0,53.21875
+100% flexible EV,C,day,Flexible,4,9,16,11,8.131578947368425,120.0,127.72500000000001,50.0,53.21875
+100% flexible EV,A,day,Flexible,4,9,16,12,21.131578947368425,127.72500000000001,147.8,53.21875,61.58333333333334
+100% flexible EV,B,day,Flexible,4,9,16,12,21.131578947368425,127.72500000000001,147.8,53.21875,61.58333333333334
+100% flexible EV,C,day,Flexible,4,9,16,12,21.131578947368425,127.72500000000001,147.8,53.21875,61.58333333333334
+100% flexible EV,A,day,Flexible,4,9,16,13,17.131578947368425,147.8,164.07500000000002,61.58333333333334,68.36458333333333
+100% flexible EV,B,day,Flexible,4,9,16,13,17.131578947368425,147.8,164.07500000000002,61.58333333333334,68.36458333333333
+100% flexible EV,C,day,Flexible,4,9,16,13,17.131578947368425,147.8,164.07500000000002,61.58333333333334,68.36458333333333
+100% flexible EV,A,day,Flexible,4,9,16,14,4.131578947368425,164.07500000000002,168.00000000000003,68.36458333333333,70.00000000000001
+100% flexible EV,B,day,Flexible,4,9,16,14,4.131578947368425,164.07500000000002,168.00000000000003,68.36458333333333,70.00000000000001
+100% flexible EV,C,day,Flexible,4,9,16,14,4.131578947368425,164.07500000000002,168.00000000000003,68.36458333333333,70.00000000000001
+100% flexible EV,A,day,Flexible,4,9,16,15,0.0,168.00000000000003,168.00000000000003,70.00000000000001,70.00000000000001
+100% flexible EV,B,day,Flexible,4,9,16,15,0.0,168.00000000000003,168.00000000000003,70.00000000000001,70.00000000000001
+100% flexible EV,C,day,Flexible,4,9,16,15,0.0,168.00000000000003,168.00000000000003,70.00000000000001,70.00000000000001
+100% flexible EV,A,evening,Flexible,4,17,24,17,13.756578947368428,120.0,133.06875,50.0,55.4453125
+100% flexible EV,B,evening,Flexible,4,17,24,17,13.756578947368428,120.0,133.06875,50.0,55.4453125
+100% flexible EV,C,evening,Flexible,4,17,24,17,13.756578947368428,120.0,133.06875,50.0,55.4453125
+100% flexible EV,A,evening,Flexible,4,17,24,18,0.0,133.06875,133.06875,55.4453125,55.4453125
+100% flexible EV,B,evening,Flexible,4,17,24,18,0.0,133.06875,133.06875,55.4453125,55.4453125
+100% flexible EV,C,evening,Flexible,4,17,24,18,0.0,133.06875,133.06875,55.4453125,55.4453125
+100% flexible EV,A,evening,Flexible,4,17,24,19,0.0,133.06875,133.06875,55.4453125,55.4453125
+100% flexible EV,B,evening,Flexible,4,17,24,19,0.0,133.06875,133.06875,55.4453125,55.4453125
+100% flexible EV,C,evening,Flexible,4,17,24,19,0.0,133.06875,133.06875,55.4453125,55.4453125
+100% flexible EV,A,evening,Flexible,4,17,24,20,0.0,133.06875,133.06875,55.4453125,55.4453125
+100% flexible EV,B,evening,Flexible,4,17,24,20,0.0,133.06875,133.06875,55.4453125,55.4453125
+100% flexible EV,C,evening,Flexible,4,17,24,20,0.0,133.06875,133.06875,55.4453125,55.4453125
+100% flexible EV,A,evening,Flexible,4,17,24,21,3.756578947368425,133.06875,136.6375,55.4453125,56.93229166666666
+100% flexible EV,B,evening,Flexible,4,17,24,21,3.756578947368425,133.06875,136.6375,55.4453125,56.93229166666666
+100% flexible EV,C,evening,Flexible,4,17,24,21,3.756578947368425,133.06875,136.6375,55.4453125,56.93229166666666
+100% flexible EV,A,evening,Flexible,4,17,24,22,12.756578947368425,136.6375,148.75625,56.93229166666666,61.981770833333336
+100% flexible EV,B,evening,Flexible,4,17,24,22,12.756578947368425,136.6375,148.75625,56.93229166666666,61.981770833333336
+100% flexible EV,C,evening,Flexible,4,17,24,22,12.756578947368425,136.6375,148.75625,56.93229166666666,61.981770833333336
+100% flexible EV,A,evening,Flexible,4,17,24,23,20.256578947368425,148.75625,168.0,61.981770833333336,70.0
+100% flexible EV,B,evening,Flexible,4,17,24,23,20.256578947368425,148.75625,168.0,61.981770833333336,70.0
+100% flexible EV,C,evening,Flexible,4,17,24,23,20.256578947368425,148.75625,168.0,61.981770833333336,70.0
