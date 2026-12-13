@@ -1,0 +1,10 @@
+scenario,iteration,linear_slack_pct_points,linear_objective,ac_objective,violation_hours,ac_severity_pct_points,margin_excess_pct_points
+Joint without network limits,1,0.0,2276.3383384445256,2281.8867461941713,0,0.0,0.0
+Joint without network limits,2,0.0,2278.7924072949177,2280.558189051863,0,0.0,0.0
+Joint without network limits,3,0.0,2278.3695026735522,2279.862059004128,0,0.0,0.0
+Joint without network limits,4,0.0,2278.684219004235,2280.252322430142,0,0.0,0.0
+Joint without network limits,5,0.0,2278.3730247289855,2279.873280088066,0,0.0,0.0
+Joint without network limits,6,0.0,2278.6694912898424,2280.2482792903834,0,0.0,0.0
+Network-aware coordinated,1,0.0,2276.3383384445256,2281.8867461941745,0,0.0,0.0
+Network-aware coordinated,2,0.0,2278.79240729522,2280.558189051585,0,0.0,0.0
+Network-aware coordinated,3,0.0,2278.3695026733612,2279.8620590041573,0,0.0,0.0

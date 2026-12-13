@@ -1,0 +1,169 @@
+scenario,bus,cohort,hour,charge_kw,energy_start_kwh,energy_end_kwh,departure
+Uncontrolled devices,A,day,9,28.0,120.0,146.6,16
+Uncontrolled devices,A,day,10,22.526315789473685,146.6,168.0,16
+Uncontrolled devices,A,day,11,0.0,168.0,168.0,16
+Uncontrolled devices,A,day,12,0.0,168.0,168.0,16
+Uncontrolled devices,A,day,13,0.0,168.0,168.0,16
+Uncontrolled devices,A,day,14,0.0,168.0,168.0,16
+Uncontrolled devices,A,day,15,0.0,168.0,168.0,16
+Uncontrolled devices,A,evening,17,28.0,120.0,146.6,24
+Uncontrolled devices,A,evening,18,22.526315789473685,146.6,168.0,24
+Uncontrolled devices,A,evening,19,0.0,168.0,168.0,24
+Uncontrolled devices,A,evening,20,0.0,168.0,168.0,24
+Uncontrolled devices,A,evening,21,0.0,168.0,168.0,24
+Uncontrolled devices,A,evening,22,0.0,168.0,168.0,24
+Uncontrolled devices,A,evening,23,0.0,168.0,168.0,24
+Uncontrolled devices,B,day,9,28.0,120.0,146.6,16
+Uncontrolled devices,B,day,10,22.526315789473685,146.6,168.0,16
+Uncontrolled devices,B,day,11,0.0,168.0,168.0,16
+Uncontrolled devices,B,day,12,0.0,168.0,168.0,16
+Uncontrolled devices,B,day,13,0.0,168.0,168.0,16
+Uncontrolled devices,B,day,14,0.0,168.0,168.0,16
+Uncontrolled devices,B,day,15,0.0,168.0,168.0,16
+Uncontrolled devices,B,evening,17,28.0,120.0,146.6,24
+Uncontrolled devices,B,evening,18,22.526315789473685,146.6,168.0,24
+Uncontrolled devices,B,evening,19,0.0,168.0,168.0,24
+Uncontrolled devices,B,evening,20,0.0,168.0,168.0,24
+Uncontrolled devices,B,evening,21,0.0,168.0,168.0,24
+Uncontrolled devices,B,evening,22,0.0,168.0,168.0,24
+Uncontrolled devices,B,evening,23,0.0,168.0,168.0,24
+Uncontrolled devices,C,day,9,28.0,120.0,146.6,16
+Uncontrolled devices,C,day,10,22.526315789473685,146.6,168.0,16
+Uncontrolled devices,C,day,11,0.0,168.0,168.0,16
+Uncontrolled devices,C,day,12,0.0,168.0,168.0,16
+Uncontrolled devices,C,day,13,0.0,168.0,168.0,16
+Uncontrolled devices,C,day,14,0.0,168.0,168.0,16
+Uncontrolled devices,C,day,15,0.0,168.0,168.0,16
+Uncontrolled devices,C,evening,17,28.0,120.0,146.6,24
+Uncontrolled devices,C,evening,18,22.526315789473685,146.6,168.0,24
+Uncontrolled devices,C,evening,19,0.0,168.0,168.0,24
+Uncontrolled devices,C,evening,20,0.0,168.0,168.0,24
+Uncontrolled devices,C,evening,21,0.0,168.0,168.0,24
+Uncontrolled devices,C,evening,22,0.0,168.0,168.0,24
+Uncontrolled devices,C,evening,23,0.0,168.0,168.0,24
+Independent flexibility,A,day,9,0.0,120.0,120.0,16
+Independent flexibility,A,day,10,0.0,120.0,120.0,16
+Independent flexibility,A,day,11,8.131578947368425,120.0,127.72500000000001,16
+Independent flexibility,A,day,12,21.131578947368425,127.72500000000001,147.8,16
+Independent flexibility,A,day,13,17.131578947368425,147.8,164.07500000000002,16
+Independent flexibility,A,day,14,4.131578947368425,164.07500000000002,168.00000000000003,16
+Independent flexibility,A,day,15,0.0,168.00000000000003,168.00000000000003,16
+Independent flexibility,A,evening,17,13.756578947368428,120.0,133.06875,24
+Independent flexibility,A,evening,18,0.0,133.06875,133.06875,24
+Independent flexibility,A,evening,19,0.0,133.06875,133.06875,24
+Independent flexibility,A,evening,20,0.0,133.06875,133.06875,24
+Independent flexibility,A,evening,21,3.756578947368425,133.06875,136.6375,24
+Independent flexibility,A,evening,22,12.756578947368425,136.6375,148.75625,24
+Independent flexibility,A,evening,23,20.256578947368425,148.75625,168.0,24
+Independent flexibility,B,day,9,0.0,120.0,120.0,16
+Independent flexibility,B,day,10,0.0,120.0,120.0,16
+Independent flexibility,B,day,11,8.131578947368425,120.0,127.72500000000001,16
+Independent flexibility,B,day,12,21.131578947368425,127.72500000000001,147.8,16
+Independent flexibility,B,day,13,17.131578947368425,147.8,164.07500000000002,16
+Independent flexibility,B,day,14,4.131578947368425,164.07500000000002,168.00000000000003,16
+Independent flexibility,B,day,15,0.0,168.00000000000003,168.00000000000003,16
+Independent flexibility,B,evening,17,13.756578947368428,120.0,133.06875,24
+Independent flexibility,B,evening,18,0.0,133.06875,133.06875,24
+Independent flexibility,B,evening,19,0.0,133.06875,133.06875,24
+Independent flexibility,B,evening,20,0.0,133.06875,133.06875,24
+Independent flexibility,B,evening,21,3.756578947368425,133.06875,136.6375,24
+Independent flexibility,B,evening,22,12.756578947368425,136.6375,148.75625,24
+Independent flexibility,B,evening,23,20.256578947368425,148.75625,168.0,24
+Independent flexibility,C,day,9,0.0,120.0,120.0,16
+Independent flexibility,C,day,10,0.0,120.0,120.0,16
+Independent flexibility,C,day,11,8.131578947368425,120.0,127.72500000000001,16
+Independent flexibility,C,day,12,21.131578947368425,127.72500000000001,147.8,16
+Independent flexibility,C,day,13,17.131578947368425,147.8,164.07500000000002,16
+Independent flexibility,C,day,14,4.131578947368425,164.07500000000002,168.00000000000003,16
+Independent flexibility,C,day,15,0.0,168.00000000000003,168.00000000000003,16
+Independent flexibility,C,evening,17,13.756578947368428,120.0,133.06875,24
+Independent flexibility,C,evening,18,0.0,133.06875,133.06875,24
+Independent flexibility,C,evening,19,0.0,133.06875,133.06875,24
+Independent flexibility,C,evening,20,0.0,133.06875,133.06875,24
+Independent flexibility,C,evening,21,3.756578947368425,133.06875,136.6375,24
+Independent flexibility,C,evening,22,12.756578947368425,136.6375,148.75625,24
+Independent flexibility,C,evening,23,20.256578947368425,148.75625,168.0,24
+Joint without network limits,A,day,9,0.0,120.0,120.0,16
+Joint without network limits,A,day,10,24.927094161113025,120.0,143.68073945305738,16
+Joint without network limits,A,day,11,0.0,143.68073945305738,143.68073945305738,16
+Joint without network limits,A,day,12,0.0,143.68073945305738,143.68073945305738,16
+Joint without network limits,A,day,13,25.247941437366077,143.68073945305738,167.66628381855514,16
+Joint without network limits,A,day,14,0.0,167.66628381855514,167.66628381855514,16
+Joint without network limits,A,day,15,0.35128019099458274,167.66628381855514,168.0,16
+Joint without network limits,A,evening,17,22.52631578947369,120.0,141.4,24
+Joint without network limits,A,evening,18,0.0,141.4,141.4,24
+Joint without network limits,A,evening,19,0.0,141.4,141.4,24
+Joint without network limits,A,evening,20,0.0,141.4,141.4,24
+Joint without network limits,A,evening,21,0.0,141.4,141.4,24
+Joint without network limits,A,evening,22,0.0,141.4,141.4,24
+Joint without network limits,A,evening,23,28.0,141.4,168.0,24
+Joint without network limits,B,day,9,0.0,120.0,120.0,16
+Joint without network limits,B,day,10,9.331235644876646,120.0,128.8646738626328,16
+Joint without network limits,B,day,11,13.195080144597043,128.8646738626328,141.39999999999998,16
+Joint without network limits,B,day,12,0.0,141.39999999999998,141.39999999999998,16
+Joint without network limits,B,day,13,28.0,141.39999999999998,167.99999999999997,16
+Joint without network limits,B,day,14,0.0,167.99999999999997,167.99999999999997,16
+Joint without network limits,B,day,15,0.0,167.99999999999997,167.99999999999997,16
+Joint without network limits,B,evening,17,24.44638568906329,120.0,143.2240664046101,24
+Joint without network limits,B,evening,18,0.9901130069235404,143.2240664046101,144.1646737611875,24
+Joint without network limits,B,evening,19,0.0,144.1646737611875,144.1646737611875,24
+Joint without network limits,B,evening,20,6.930439252242357,144.1646737611875,150.74859105081774,24
+Joint without network limits,B,evening,21,0.0,150.74859105081774,150.74859105081774,24
+Joint without network limits,B,evening,22,15.655060165199504,150.74859105081774,165.62089820775728,24
+Joint without network limits,B,evening,23,2.5043176760451007,165.62089820775728,168.0000000000001,24
+Joint without network limits,C,day,9,0.0,120.0,120.0,16
+Joint without network limits,C,day,10,0.0,120.0,120.0,16
+Joint without network limits,C,day,11,28.0,120.0,146.6,16
+Joint without network limits,C,day,12,0.0,146.6,146.6,16
+Joint without network limits,C,day,13,22.52631578947369,146.6,168.0,16
+Joint without network limits,C,day,14,0.0,168.0,168.0,16
+Joint without network limits,C,day,15,0.0,168.0,168.0,16
+Joint without network limits,C,evening,17,0.0,120.0,120.0,24
+Joint without network limits,C,evening,18,28.0,120.0,146.6,24
+Joint without network limits,C,evening,19,18.825561330220207,146.6,164.4842832637092,24
+Joint without network limits,C,evening,20,3.70075445925348,164.4842832637092,168.0,24
+Joint without network limits,C,evening,21,0.0,168.0,168.0,24
+Joint without network limits,C,evening,22,0.0,168.0,168.0,24
+Joint without network limits,C,evening,23,0.0,168.0,168.0,24
+Network-aware coordinated,A,day,9,0.0,120.0,120.0,16
+Network-aware coordinated,A,day,10,24.927094161113025,120.0,143.68073945305738,16
+Network-aware coordinated,A,day,11,0.0,143.68073945305738,143.68073945305738,16
+Network-aware coordinated,A,day,12,0.0,143.68073945305738,143.68073945305738,16
+Network-aware coordinated,A,day,13,25.247941437366077,143.68073945305738,167.66628381855514,16
+Network-aware coordinated,A,day,14,0.0,167.66628381855514,167.66628381855514,16
+Network-aware coordinated,A,day,15,0.35128019099458274,167.66628381855514,168.0,16
+Network-aware coordinated,A,evening,17,22.52631578947369,120.0,141.4,24
+Network-aware coordinated,A,evening,18,0.0,141.4,141.4,24
+Network-aware coordinated,A,evening,19,0.0,141.4,141.4,24
+Network-aware coordinated,A,evening,20,0.0,141.4,141.4,24
+Network-aware coordinated,A,evening,21,0.0,141.4,141.4,24
+Network-aware coordinated,A,evening,22,0.0,141.4,141.4,24
+Network-aware coordinated,A,evening,23,28.0,141.4,168.0,24
+Network-aware coordinated,B,day,9,0.0,120.0,120.0,16
+Network-aware coordinated,B,day,10,9.331235644876646,120.0,128.8646738626328,16
+Network-aware coordinated,B,day,11,13.195080144597043,128.8646738626328,141.39999999999998,16
+Network-aware coordinated,B,day,12,0.0,141.39999999999998,141.39999999999998,16
+Network-aware coordinated,B,day,13,28.0,141.39999999999998,167.99999999999997,16
+Network-aware coordinated,B,day,14,0.0,167.99999999999997,167.99999999999997,16
+Network-aware coordinated,B,day,15,0.0,167.99999999999997,167.99999999999997,16
+Network-aware coordinated,B,evening,17,24.446385689097305,120.0,143.22406640464243,24
+Network-aware coordinated,B,evening,18,0.9901130070081439,143.22406640464243,144.16467376130018,24
+Network-aware coordinated,B,evening,19,0.0,144.16467376130018,144.16467376130018,24
+Network-aware coordinated,B,evening,20,6.9304392521322695,144.16467376130018,150.74859105082584,24
+Network-aware coordinated,B,evening,21,0.0,150.74859105082584,150.74859105082584,24
+Network-aware coordinated,B,evening,22,15.655060165198446,150.74859105082584,165.62089820776436,24
+Network-aware coordinated,B,evening,23,2.5043176760376196,165.62089820776436,168.00000000000009,24
+Network-aware coordinated,C,day,9,0.0,120.0,120.0,16
+Network-aware coordinated,C,day,10,0.0,120.0,120.0,16
+Network-aware coordinated,C,day,11,28.0,120.0,146.6,16
+Network-aware coordinated,C,day,12,0.0,146.6,146.6,16
+Network-aware coordinated,C,day,13,22.52631578947369,146.6,168.0,16
+Network-aware coordinated,C,day,14,0.0,168.0,168.0,16
+Network-aware coordinated,C,day,15,0.0,168.0,168.0,16
+Network-aware coordinated,C,evening,17,0.0,120.0,120.0,24
+Network-aware coordinated,C,evening,18,28.0,120.0,146.6,24
+Network-aware coordinated,C,evening,19,18.825561330202433,146.6,164.4842832636923,24
+Network-aware coordinated,C,evening,20,3.7007544592712542,164.4842832636923,168.0,24
+Network-aware coordinated,C,evening,21,0.0,168.0,168.0,24
+Network-aware coordinated,C,evening,22,0.0,168.0,168.0,24
+Network-aware coordinated,C,evening,23,0.0,168.0,168.0,24
