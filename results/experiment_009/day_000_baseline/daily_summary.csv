@@ -1,0 +1,2 @@
+scenario,peak_import_kw,peak_export_kw,min_vm_pu,max_vm_pu,max_line_pct,max_trafo_pct,violation_quarters,violation_hours,import_kwh,export_kwh,loss_kwh,ev_battery_kwh,hp_kwh,charge_kwh,discharge_kwh,native_load_kwh,sgen_kwh,battery_loss_kwh,integrated_p_residual_kwh,max_p_error_kw,max_q_error_kvar
+Native baseline,75.60317103417752,0,1.0069321694652063,1.025,20.086784513856085,47.26447286486239,0,0,817.7443927565544,0.0,15.980184757254353,0.0,0.0,0.0,0.0,801.764208,0.0,0.0,7.000162981826014e-10,1.9122192978365815e-10,2.4891158199261826e-10
