@@ -1,0 +1,80 @@
+{
+  "spec": {
+    "stage": "011D",
+    "id": "2016-07-27_d1_p1_f1_w1",
+    "date": "2016-07-27",
+    "demand": 1.0,
+    "pv": 1.0,
+    "factor": 1.0,
+    "weight": 1.0,
+    "empirical": false
+  },
+  "input_hashes": {
+    "experiment_011_combined.py": "0ed5271e92c9389a6d3c9cffca9208ee488daf2d220689c027821cf9b29e0520",
+    "benchmark_native_study.py": "3bd65bd43d786e5d7c2370d375aa1b7189f8aff831f4ea3be55c33f39eebe5b9",
+    "experiment_011_multiday.py": "e3fb71937092ff6e22a74219d9d8d7c45b3a9e302e0b05530711ad1c57ed04a5",
+    "experiment_011_select_days.py": "21f270f9b08a4b835711205a42bf355ce70a4edc269fcd89d5dac357abd2d1aa",
+    "experiment_011_stress_screen.py": "4f4df79b46762411b713f8c0d2b90553bccb0888684689f87eca2ab73c61931f",
+    "results/experiment_011/day_selection/selected_days.csv": "9fc02c07fab931e54302d47cceb78e76f6be0ae4bdbfd7f0f60bdce51ee02682",
+    "results/experiment_011/stress_screen/screen_summary.csv": "eac5e24ed3fca8a2eef6f657f0861ddaabd8b85dc0c223df21fff8551a91538f",
+    "data/processed/rapt_house_e_2017-02-03.csv": "e4b5051ec6de79e93c2766ff3e611616e35832de816c1131484e7e3aa2476134",
+    "data/processed/rapt_house_e_2017-02-03.json": "27c4b2dee7e0c5ced27a4b7a1deef0102f80fde9243959eed60401fc85e8307f",
+    "results/experiment_011/multiday/2016-02-03/daily_summary.csv": "1d64739cefb40e8ad1676b0018e09493fee2485201e16ed5a609469b9f320d88",
+    "results/experiment_011/multiday/2016-01-01/daily_summary.csv": "a2ca9248415b868e03c24bccf9a80440a2cb3b12c86077ca7363892507d7f488",
+    "results/experiment_011/multiday/2016-07-27/daily_summary.csv": "975cb5959b4b86ee456bbe28caf5ceacfd1c90a069c2614107c83270bf7dcd21",
+    "results/experiment_010/day_033/2017-02-03/case_b/daily_summary.csv": "2f199b129350a7ff9fcacb8f7d6d380534867e4861b2f59ff9853084a09970e1",
+    "results/experiment_009/day_033_der/provenance.json": "cddc8a8c23c492482b73a4ea8c6a37e06492b900190e74a763f2ee18f001670c"
+  },
+  "regression": {
+    "Native baseline": 3.552713678800501e-15,
+    "Uncontrolled devices": 3.552713678800501e-15
+  },
+  "attempted_final_records": 480,
+  "converged_final_records": 480,
+  "status": "COMPLETE",
+  "device_factor": 1.0,
+  "ev_count": 6,
+  "battery_kw": 15.0,
+  "battery_kwh": 75.0,
+  "heat_pump_kw": 9.0,
+  "der_buses": [
+    7,
+    10,
+    12
+  ],
+  "temperature": [
+    5.0,
+    5.0,
+    4.0,
+    4.0,
+    4.0,
+    4.0,
+    5.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    10.0,
+    10.0,
+    9.0,
+    8.0,
+    7.0,
+    6.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0
+  ],
+  "python": "3.14.7 (v3.14.7:823f0323ee6, Aug  5 2026, 07:07:01) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "pandapower": "3.5.6",
+    "simbench": "1.6.3"
+  },
+  "method": "Hourly device schedules; independent hourly proxy; joint and network quarter-hour AC sensitivities, 3 iterations. Network minimises maximum linearised limit slack before energy/peak objective. Not global infeasibility proof. Device scaling assumes identical parallel units and fixed siting. No PV curtailment. Independent comparator optimises categories separately; not a central optimum."
+}

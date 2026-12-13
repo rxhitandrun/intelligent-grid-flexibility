@@ -1,0 +1,5 @@
+scenario,min_soc_pct,max_soc_pct,final_soc_pct,min_temp_c,max_temp_c,final_temp_error_c,max_ev_energy_error_kwh
+Uncontrolled devices,20.0,20.0,20.0,21.0,21.0,0.0,0.0
+Independent flexibility,19.999999999999996,77.0,19.999999999999996,19.999999999999996,22.000000000000007,3.552713678800501e-15,0.0
+Joint without network limits,20.0,77.0,20.0,20.0,22.000000000000004,0.0,0.0
+Network-aware coordinated,20.0,77.0,20.0,20.0,22.000000000000004,0.0,0.0

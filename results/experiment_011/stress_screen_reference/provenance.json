@@ -1,0 +1,58 @@
+{
+  "experiment": "011B_screen",
+  "reference_only": true,
+  "network": "1-LV-rural1--0-sw",
+  "levels": [
+    1.0
+  ],
+  "roles": [
+    "annual_max_proxy_import",
+    "annual_max_proxy_export"
+  ],
+  "manifest_sha256": "9fc02c07fab931e54302d47cceb78e76f6be0ae4bdbfd7f0f60bdce51ee02682",
+  "core_sha256": "3bd65bd43d786e5d7c2370d375aa1b7189f8aff831f4ea3be55c33f39eebe5b9",
+  "script_sha256": "4f4df79b46762411b713f8c0d2b90553bccb0888684689f87eca2ab73c61931f",
+  "regression_max_abs_difference": {
+    "2016-01-01": 1.7763568394002505e-15,
+    "2016-07-27": 3.552713678800501e-15
+  },
+  "der_buses": [
+    7,
+    10,
+    12
+  ],
+  "python": "3.14.7 (v3.14.7:823f0323ee6, Aug  5 2026, 07:07:01) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "pandapower": "3.5.6",
+    "simbench": "1.6.3"
+  },
+  "temperature": [
+    5.0,
+    5.0,
+    4.0,
+    4.0,
+    4.0,
+    4.0,
+    5.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    10.0,
+    10.0,
+    9.0,
+    8.0,
+    7.0,
+    6.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0
+  ],
+  "limitations": "Hypothetical one-factor growth scenarios, fixed DER capacities and schedule, no optimisation, no change to network equipment. Nonconverged slots have no valid AC measurements; observed extrema use converged slots only. No daily energies reported for incomplete cases. PV P/Q scaling and nameplate scaling assume unchanged inverter power factor."
+}

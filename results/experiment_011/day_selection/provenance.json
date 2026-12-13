@@ -1,0 +1,13 @@
+{
+  "network": "1-LV-rural1--0-sw",
+  "python": "3.14.7 (v3.14.7:823f0323ee6, Aug  5 2026, 07:07:01) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "simbench": "1.6.3",
+  "core_sha256": "3bd65bd43d786e5d7c2370d375aa1b7189f8aff831f4ea3be55c33f39eebe5b9",
+  "reference_commit": "6451724",
+  "timestamp_basis": "Native SimBench calendar labels; no timezone conversion or assumed DST correction",
+  "selection": "Reference + closest to seasonal median net daily energy + annual extremes of coincident net power; ties by earliest date. Duplicate roles on the same date are retained in manifest but should be simulated only once.",
+  "proxy": "Sum of profiled in-service load P minus profiled in-service sgen P with native scaling; no network losses or DERs. Not AC power flow.",
+  "exclusions": "Irregular or incomplete calendar days and nonfinite profiles.",
+  "temperatures": "For initial electrical seasonality comparison retain Experiment 009 illustrative temperature in all days; no claim of actual seasonal weather.",
+  "reference_regression": "All profile tables and timestamps exactly match day-index 33; daily load and generation match saved AC summaries within 1e-5 kWh."
+}

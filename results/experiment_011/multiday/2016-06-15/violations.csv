@@ -1,0 +1,1 @@
+grid_kw,import_kw,export_kw,loss_kw,min_vm_pu,max_vm_pu,max_line_pct,max_trafo_pct,p_error_kw,q_error_kvar,violation,severity_pct_points,native_load_kw,sgen_kw,ev_kw,hp_kw,charge_kw,discharge_kw,scenario,slot,hour,soc_hour_start_pct,timestamp

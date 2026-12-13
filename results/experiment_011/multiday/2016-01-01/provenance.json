@@ -1,0 +1,63 @@
+{
+  "experiment": "011A",
+  "date": "2016-01-01",
+  "roles": [
+    "annual_max_proxy_import"
+  ],
+  "first_row": 0,
+  "last_row": 95,
+  "network": "1-LV-rural1--0-sw",
+  "base_commit": "6451724",
+  "core_sha256": "3bd65bd43d786e5d7c2370d375aa1b7189f8aff831f4ea3be55c33f39eebe5b9",
+  "manifest_sha256": "9fc02c07fab931e54302d47cceb78e76f6be0ae4bdbfd7f0f60bdce51ee02682",
+  "python": "3.14.7 (v3.14.7:823f0323ee6, Aug  5 2026, 07:07:01) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "pandapower": "3.5.6",
+    "simbench": "1.6.3"
+  },
+  "der_buses": [
+    7,
+    10,
+    12
+  ],
+  "outdoor_hourly_c": [
+    5.0,
+    5.0,
+    4.0,
+    4.0,
+    4.0,
+    4.0,
+    5.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    10.0,
+    10.0,
+    9.0,
+    8.0,
+    7.0,
+    6.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0
+  ],
+  "temperature_source": "Same illustrative temperature as Experiment 009, not seasonal measured weather",
+  "reference_max_absolute_summary_difference": null,
+  "ac_solver": {
+    "algorithm": "nr",
+    "init": "dc",
+    "max_iteration": 30,
+    "calculate_voltage_angles": true,
+    "numba": false,
+    "check_connectivity": true
+  },
+  "limitations": "Independent representative days, not a continuous simulation. All device initial/terminal states reset by design. Native profile seasonality only. Fixed DER capacities and objective. No global optimum claim."
+}
